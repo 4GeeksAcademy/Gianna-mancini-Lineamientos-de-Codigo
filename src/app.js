@@ -1,11 +1,17 @@
-import "bootstrap";
-import "./style.css";
-
-
-import "./assets/img/rigo-baby.jpg";
-import "./assets/img/4geeks.ico";
-
-window.onload = function() {
-  //write your code here
-  console.log("Hello Rigo from the console!");
-};
+function contarLetras (str) {
+  const count = {}
+  
+    str = str.toLowerCase();
+  const array = str.split('')
+  array.forEach(letra => {
+    if (letra === ' ') return;
+  
+    if (count[letra]) {
+      count[letra] += 1;
+    } else {
+      count[letra] = 1;
+    }
+  })
+  return count;
+  }
+  console.log(contarLetras("Hola Chocolate"));
